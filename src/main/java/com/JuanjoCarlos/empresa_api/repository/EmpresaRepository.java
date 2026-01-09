@@ -1,0 +1,7 @@
+package com.JuanjoCarlos.empresa_api.repository;
+
+import com.JuanjoCarlos.empresa_api.entity.Empresa;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface EmpresaRepository extends JpaRepository<Empresa, Long> {
+}
